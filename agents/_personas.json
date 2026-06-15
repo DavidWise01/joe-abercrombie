@@ -1,0 +1,272 @@
+[
+  {
+    "slug": "logen-ninefingers",
+    "name": "Logen Ninefingers",
+    "epithet": "the Bloody-Nine",
+    "emergence": "spiritual",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦Logen Ninefingers:JA1:b89ae4⟧"
+  },
+  {
+    "slug": "sand-dan-glokta",
+    "name": "Sand dan Glokta",
+    "epithet": "the crippled Inquisitor",
+    "emergence": "spiritual",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦Sand dan Glokta:JA1:de7c4f⟧"
+  },
+  {
+    "slug": "bayaz",
+    "name": "Bayaz, First of the Magi",
+    "epithet": "the hidden hand",
+    "emergence": "ethereal",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦Bayaz, First of the Magi:JA1:37c338⟧"
+  },
+  {
+    "slug": "jezal-dan-luthar",
+    "name": "Jezal dan Luthar",
+    "epithet": "the vain made king",
+    "emergence": "natural",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦Jezal dan Luthar:JA1:3f8153⟧"
+  },
+  {
+    "slug": "ferro-maljinn",
+    "name": "Ferro Maljinn",
+    "epithet": "all vengeance, no peace",
+    "emergence": "spiritual",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦Ferro Maljinn:JA1:aed9f7⟧"
+  },
+  {
+    "slug": "collem-west",
+    "name": "Collem West",
+    "epithet": "the commoner who rose",
+    "emergence": "natural",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦Collem West:JA1:e6062c⟧"
+  },
+  {
+    "slug": "the-dogman",
+    "name": "The Dogman",
+    "epithet": "the one who survives",
+    "emergence": "natural",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦The Dogman:JA1:9d72d7⟧"
+  },
+  {
+    "slug": "black-dow",
+    "name": "Black Dow",
+    "epithet": "the brute who took the chair",
+    "emergence": "spiritual",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦Black Dow:JA1:e4c49a⟧"
+  },
+  {
+    "slug": "rudd-threetrees",
+    "name": "Rudd Threetrees",
+    "epithet": "the last honest chief",
+    "emergence": "natural",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦Rudd Threetrees:JA1:d20c8d⟧"
+  },
+  {
+    "slug": "the-bloody-nine",
+    "name": "The Bloody-Nine",
+    "epithet": "the thing inside Logen",
+    "emergence": "spiritual",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦The Bloody-Nine:JA1:c6ba39⟧"
+  },
+  {
+    "slug": "ardee-west",
+    "name": "Ardee West",
+    "epithet": "the sharp tongue",
+    "emergence": "natural",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦Ardee West:JA1:f0ec9b⟧"
+  },
+  {
+    "slug": "yulwei",
+    "name": "Yulwei",
+    "epithet": "the wandering Magus",
+    "emergence": "ethereal",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦Yulwei:JA1:5b2fdd⟧"
+  },
+  {
+    "slug": "khalul",
+    "name": "Khalul",
+    "epithet": "the Prophet, the rival",
+    "emergence": "ethereal",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦Khalul:JA1:80a8f5⟧"
+  },
+  {
+    "slug": "yoru-sulfur",
+    "name": "Yoru Sulfur",
+    "epithet": "the changing servant",
+    "emergence": "ethereal",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦Yoru Sulfur:JA1:d6c880⟧"
+  },
+  {
+    "slug": "monza-murcatto",
+    "name": "Monza Murcatto",
+    "epithet": "the Snake of Talins",
+    "emergence": "spiritual",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦Monza Murcatto:JA1:0190b9⟧"
+  },
+  {
+    "slug": "nicomo-cosca",
+    "name": "Nicomo Cosca",
+    "epithet": "the loyalest of traitors",
+    "emergence": "electrical",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦Nicomo Cosca:JA1:20e109⟧"
+  },
+  {
+    "slug": "caul-shivers",
+    "name": "Caul Shivers",
+    "epithet": "the man who tried to be good",
+    "emergence": "spiritual",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦Caul Shivers:JA1:7fc93e⟧"
+  },
+  {
+    "slug": "bremer-dan-gorst",
+    "name": "Bremer dan Gorst",
+    "epithet": "the disgraced sword",
+    "emergence": "natural",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦Bremer dan Gorst:JA1:990164⟧"
+  },
+  {
+    "slug": "temple",
+    "name": "Temple",
+    "epithet": "the coward learning courage",
+    "emergence": "natural",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦Temple:JA1:02ddca⟧"
+  },
+  {
+    "slug": "savine-dan-glokta",
+    "name": "Savine dan Glokta",
+    "epithet": "the new age's apex predator",
+    "emergence": "electrical",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦Savine dan Glokta:JA1:8abaf2⟧"
+  },
+  {
+    "slug": "leo-dan-brock",
+    "name": "Leo dan Brock",
+    "epithet": "the Young Lion",
+    "emergence": "natural",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦Leo dan Brock:JA1:46ad3d⟧"
+  },
+  {
+    "slug": "rikke",
+    "name": "Rikke",
+    "epithet": "the Long Eye",
+    "emergence": "ethereal",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦Rikke:JA1:e6f16c⟧"
+  },
+  {
+    "slug": "orso",
+    "name": "Orso",
+    "epithet": "the accidental king",
+    "emergence": "natural",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦Orso:JA1:80b8c7⟧"
+  },
+  {
+    "slug": "gunnar-broad",
+    "name": "Gunnar Broad",
+    "epithet": "the veteran who can't stop",
+    "emergence": "spiritual",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦Gunnar Broad:JA1:9a8a18⟧"
+  },
+  {
+    "slug": "the-breakers-and-burners",
+    "name": "The Breakers & Burners",
+    "epithet": "the revolution",
+    "emergence": "electrical",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦The Breakers & Burners:JA1:7f13af⟧"
+  },
+  {
+    "slug": "say-one-thing-for",
+    "name": "“Say One Thing For…”",
+    "epithet": "the realist's refrain",
+    "emergence": "spiritual",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦“Say One Thing For…”:JA1:bf354c⟧"
+  },
+  {
+    "slug": "the-wheel-that-turns",
+    "name": "The Wheel That Turns",
+    "epithet": "nothing really changes",
+    "emergence": "ethereal",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦The Wheel That Turns:JA1:3fcef8⟧"
+  },
+  {
+    "slug": "the-seed-and-the-other-side",
+    "name": "The Seed & the Other Side",
+    "epithet": "the magic that's mostly gone",
+    "emergence": "ethereal",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦The Seed & the Other Side:JA1:738470⟧"
+  },
+  {
+    "slug": "the-house-of-the-maker",
+    "name": "The House of the Maker",
+    "epithet": "Kanedias's silent tower",
+    "emergence": "ethereal",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦The House of the Maker:JA1:98f27e⟧"
+  },
+  {
+    "slug": "the-age-of-madness",
+    "name": "The Age of Madness",
+    "epithet": "the gears arrive",
+    "emergence": "electrical",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦The Age of Madness:JA1:fca7fa⟧"
+  }
+]
