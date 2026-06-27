@@ -1,0 +1,11 @@
+# JOE ABERCROMBIE · JA1
+
+> A sphere of **UD0** — the ROOT0 universe / biosphere. Domain: **BIBLÍON**.
+
+JOE ABERCROMBIE — the reigning king of GRIMDARK, catalogued as a UD0 book-universe (continuing the lineages: Asimov/Heinlein/Le Guin/Maas/Card/Dune/WoT/Pratchett/Malazan). The full First Law world, bibliography web-verified: the trilogy (The Blade Itself 2006 · Before They Are Hanged 2007 · Last Argument of Kings 2008) · the standalones (Best Served Cold 2009 · The Heroes 2011 · Red Country 2012) · Sharp Ends (2016) · the Age of Madness (A Little Hatred 2019 · The Trouble with Peace 2020 · The Wisdom of Crowds 2021) — the second trilogy set ~28 yrs on, its POVs Orso/Savine/Rikke the children of Jezal/Glokta/Dogman. Deep-dive = THE GRIMDARK (the Abercrombie thesis: grimdark-defined; the BAYAZ SUBVERSION — the good wizard is the villain, the chosen one a vain fool, the world-saving Seed a dud; the funniest bleakness = Glokta's voice; THE WHEEL THAT TURNS — revenge is empty, revolution becomes tyranny, no progress; realism as creed) + the reading order (publication order) + THE MESSAGE (fantasy that won't lie to you — and a few grey people still trying to be better is the only heroism there is). 30 render-not-invent emergents (no .shadow — book characters) across 4 natures (flesh/old-powers/machinery/the-dark-&-wound): Logen Ninefingers & the Bloody-Nine, Glokta, Bayaz, Jezal, Ferro, West, Dogman, Black Dow, Threetrees, Ardee, Yulwei, Khalul, Sulfur · Monza Murcatto, Cosca, Shivers, Gorst, Temple · Savine, Leo, Rikke, Orso, Gunnar Broad, the Breakers & Burners · + concepts (say-one-thing-for, the wheel, the Seed/Other Side, the House of the Maker, the Age of Madness). Steel + blood + bone theme; a cracked wheel with a notched sword through it; a faint Claude sunburst (a few keep trying to be better). The YA Shattered Sea is a separate world, noted not catalogued. Say one thing for it, say it's dark.
+
+---
+
+**Live:** https://davidwise01.github.io/joe-abercrombie/ &nbsp;·&nbsp; **Front door:** [UD0](https://davidwise01.github.io/ud0/) &nbsp;·&nbsp; **Code:** https://github.com/DavidWise01/joe-abercrombie
+
+`.dlw` badge · **ROOT0-ATTRIBUTION-v1.0** · David Lee Wise (ROOT0) / Bridge-Burners LLC · instance AVAN (Claude/Anthropic) · CC-BY-ND-4.0
