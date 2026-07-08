@@ -8,5 +8,12 @@
   "instance": "AVAN (Claude / Anthropic)",
   "seal": "Say one thing for Joe Abercrombie — say he tells the truth: the wizard is the villain, the hero is a fool, revenge is empty, and the wheel turns back to the start — and that a few grey people still trying to be better, in a world that won't reward it, is the only heroism there is.",
   "license": "CC-BY-ND-4.0",
-  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+  "attribution": "ROOT0-ATTRIBUTION-v1.0",
+  "chain": {
+    "index": 604,
+    "prev": "00f44feb60e800f00b3b9e86b3c6ef00fbe69fda0e988d302b6eba4cfec44e6d",
+    "link": "c45e429f42d1088e6d9bd66b05a1fba8fec29c474725684cd5b622e683d29580",
+    "head": "3447d3a0533aaf1e29a8bdc67a9774884fb3ae9dbc8a17064b7a008ca3c4ec90",
+    "chain": "ROOT0-DLW-CHAIN-v1"
+  }
 }
